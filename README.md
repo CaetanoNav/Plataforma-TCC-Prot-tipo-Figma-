@@ -1,6 +1,6 @@
-# Plataforma-TCC-Prot-tipo-Figma
+# Plataforma-Iniciação Científica-Prot-tipo-Figma
 
-# Material do protótipo criado no Figma para uma plataforma dedicada ao gerenciamento de TCCs, com foco em colaboração entre alunos e professores. O objetivo do trabalho foi aplicar conceitos de IU (Interface do Usuário) e IX (Experiência do Usuário), praticar a idealização de telas e realizar testes de usabilidade para iterar sobre o design.
+# Material do protótipo criado no Figma para uma plataforma dedicada ao gerenciamento de Iniciações Científicas, com foco em colaboração entre alunos e professores. O objetivo do trabalho foi aplicar conceitos de IU (Interface do Usuário) e IX (Experiência do Usuário), praticar a idealização de telas e realizar testes de usabilidade para iterar sobre o design.
 https://www.figma.com/proto/7CPNDb5pq1BICjY0HHNHCQ/Untitled?node-id=0-1&t=Ucqlww1wjsbX9Kuj-1
 
 # Telas incluídas (apenas as que desenvolvi):
@@ -15,7 +15,7 @@ Observação: o projeto não está completo — outras telas previstas no escopo
 
 # Objetivos do projeto
 
--Proporcionar uma interface intuitiva para gerenciamento de equipes e projetos de TCC.
+-Proporcionar uma interface intuitiva para gerenciamento de equipes e projetos de Iniciação Científica.
 
 -Permitir comunicação entre membros do grupo e orientadores.
 
